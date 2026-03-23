@@ -1,0 +1,21 @@
+# Git
+.git
+.gitignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docs — not needed inside the image
+README.md
+LICENSE
+
+# Editor
+.vscode
+.idea
+*.swp
+
+# Render / Docker config — moved out of web root by Dockerfile
+render.yaml
+Dockerfile
+.dockerignore
